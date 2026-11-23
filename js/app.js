@@ -901,7 +901,7 @@ function readPhoto() {
 
         reject(
           new Error(
-            'Photo is too large. Maximum size is 800 KB.'
+            'Photo is too large. Maximum size is 5 MB.'
           )
         );
 
